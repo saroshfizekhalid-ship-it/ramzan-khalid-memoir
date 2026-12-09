@@ -70,18 +70,18 @@ html{scroll-padding-top:20px;scroll-behavior:smooth}
 
 <style>
 .stats{margin-top:calc(-1 * clamp(70px,8vw,100px));padding:0 max(5vw,18px);position:relative;z-index:2}
-.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto}
-.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 20px 40px -24px #0a102055}
-.st strong{display:block;font-family:Manrope,sans-serif;font-size:clamp(32px,3.6vw,44px);font-weight:800;line-height:1;color:var(--acc)}
-.st span{display:block;margin-top:8px;font-size:15px;color:var(--mute);line-height:1.4}
-@media(max-width:760px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto}
+.st{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 22px 26px;box-shadow:0 20px 40px -24px #0a102055}
+.st::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:4px;border-radius:0 4px 4px 0;background:var(--acc)}
+.st em{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--acc);margin-bottom:6px}
+.st b{display:block;font-family:Manrope,sans-serif;font-size:clamp(17px,1.6vw,20px);font-weight:700;line-height:1.3;color:var(--ink)}
+@media(max-width:760px){.sg{grid-template-columns:1fr}}
 </style>
-<section class="stats" aria-label="Life at a glance">
+<section class="stats" aria-label="My journey, my roles, my beliefs">
  <div class="sg">
-  <div class="st"><strong>1958</strong><span>Born in Layyah</span></div>
-  <div class="st"><strong>32</strong><span>Years at Pakistan Television</span></div>
-  <div class="st"><strong>3</strong><span>Daughters</span></div>
-  <div class="st"><strong>6</strong><span>Grandchildren</span></div>
+  <div class="st"><em>My Journey</em><b>A life spent thinking, reading, listening, and observing</b></div>
+  <div class="st"><em>My Roles</em><b>Student, teacher, journalist, husband, father</b></div>
+  <div class="st"><em>My Beliefs</em><b>Humanity first. Love for all, hatred for none</b></div>
  </div>
 </section>
 
